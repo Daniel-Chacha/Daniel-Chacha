@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Daniel-Chacha
-- 👀 Immersed into Machine Learning & Web Dev.
-- 🌱 Proficient  at  Keras, Tensorflow, Python and Next js,.
+- 👀 Immersed into Machine Learning , DevOps & Full Stack Dev.
+- 🌱 Proficient  at  Keras, Tensorflow, Kubernetes , Python and Next js,.
 - 💞️ I’m looking forward to connecting with other techies.
 - 📫 How to reach me: email - danielmwita251@gmail.com
 - 😄 Pronouns: He/ him.
