@@ -49,10 +49,10 @@
 ### 🚀 Featured projects
 
 <p align="center">
-  <a href="https://github.com/Daniel-Chacha/kubernetes-production-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Daniel-Chacha&repo=kubernetes-production-platform&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
-  <a href="https://github.com/Daniel-Chacha/audio_mind"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Daniel-Chacha&repo=audio_mind&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
-  <a href="https://github.com/Daniel-Chacha/whose_pic"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Daniel-Chacha&repo=whose_pic&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
-  <a href="https://github.com/Daniel-Chacha/covid-xray-detection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Daniel-Chacha&repo=covid-xray-detection&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
+  <a href="https://github.com/Daniel-Chacha/kubernetes-production-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Daniel-Chacha&repo=kubernetes-production-platform&theme=tokyonight&hide_border=true&description_lines_count=3" /></a>
+  <a href="https://github.com/Daniel-Chacha/audio_mind"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Daniel-Chacha&repo=audio_mind&theme=tokyonight&hide_border=true&description_lines_count=3" /></a>
+  <a href="https://github.com/Daniel-Chacha/whose_pic"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Daniel-Chacha&repo=whose_pic&theme=tokyonight&hide_border=true&description_lines_count=3" /></a>
+  <a href="https://github.com/Daniel-Chacha/covid-xray-detection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Daniel-Chacha&repo=covid-xray-detection&theme=tokyonight&hide_border=true&description_lines_count=3" /></a>
 </p>
 
 | Project | What it is |
