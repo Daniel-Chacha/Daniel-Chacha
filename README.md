@@ -16,7 +16,7 @@
 
 ## 💼 Professional summary
 
-Software engineer based in Nairobi who works across the whole stack: I build web applications with **Next.js** and **Django**, deploy and operate them on **Kubernetes**, and train the **machine-learning models** that run inside them.
+Software, ML & DevOps engineer based in Nairobi who works across the whole stack: I build web applications with **Next.js** and **Django**, deploy and operate them on **Kubernetes**, and train the **machine-learning models** that run inside them.
 
 - **Platform & DevOps:** containerised services on Kubernetes with HTTPS ingress, persistent storage, health probes and resource limits; **Prometheus, Grafana and Alertmanager** for monitoring and alerting; **GitHub Actions** pipelines that build, scan with **Trivy** and deploy.
 - **Full-stack development:** REST APIs in Django, frontends in Next.js, React and TypeScript, backed by PostgreSQL.
@@ -28,7 +28,7 @@ I care about systems that are observable, reproducible and honest about their li
 ## 👨🏾‍💻 About me
 
 - 📍 Based in **Nairobi, Kenya**
-- 🧠 Currently exploring **LLM agents, RAG pipelines** and **in-browser ML with TensorFlow.js**
+- 🧠 Currently exploring **Cloud Infrastructure, LLM agents, RAG pipelines** and **in-browser ML with TensorFlow.js**
 - 🤝 Always happy to connect with other techies and collaborate on interesting projects
 - 😄 Pronouns: he/him
 
@@ -41,7 +41,7 @@ I care about systems that are observable, reproducible and honest about their li
 | **DevOps & cloud** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,prometheus,grafana,githubactions,azure,linux,git&perline=9" alt="Docker, Kubernetes, NGINX, Prometheus, Grafana, GitHub Actions, Azure, Linux, Git" /> |
 | **Machine learning** | <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch&perline=3" alt="TensorFlow, scikit-learn, PyTorch" /> <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" height="48" alt="Keras"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" height="48" alt="Jupyter"/> |
 
-## 🚀 Featured projects
+##  Featured projects
 
 <p align="center">
   <a href="https://github.com/Daniel-Chacha/kubernetes-production-platform"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Daniel-Chacha&repo=kubernetes-production-platform&theme=tokyonight&hide_border=true&description_lines_count=3" alt="kubernetes-production-platform" /></a>
