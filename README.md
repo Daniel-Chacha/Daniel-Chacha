@@ -73,12 +73,10 @@
   <img src="https://streak-stats.demolab.com?user=Daniel-Chacha&theme=tokyonight&hide_border=true" />
 </p>
 
-### 🐍 Contribution snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Daniel-Chacha/Daniel-Chacha/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Daniel-Chacha/Daniel-Chacha/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Daniel-Chacha/Daniel-Chacha/output/github-snake-dark.svg" width="100%" />
-</picture>
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Daniel-Chacha&theme=tokyonight" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Daniel-Chacha&theme=tokyonight" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Daniel-Chacha&theme=tokyonight&utcOffset=3" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%"/>
